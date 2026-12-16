@@ -81,8 +81,22 @@ environment variable `ENABLE_ZERO_SHOT=1` before starting the server to turn it 
   and are not inputs to the model.
 
 ## 6. AI use
-Perplexity was used to restructure the mid-term Streamlit app into a client and server, write the FastAPI inference code, the training and evaluation script, and the uncertainty signals, and to draft this README. I chose the project question, [describe your own work: collecting the abstracts, running BERTopic, choosing the thresholds, writing the off-topic test texts].
-The BERTopic artifact and the galaxy sample come from HW7 and the mid-term. I reviewed the
-code and tested it by [describe what you actually did, for example running a fresh clone
-and trying in-scope, ambiguous and off-topic text]. I checked the reported metrics against
-`training/metrics.json`.
+I used Perplexity as a coding and writing assistant. It helped me restructure my mid-term
+Streamlit app into a client and a server, write the FastAPI inference code, the training and
+evaluation script, the uncertainty signals (confidence, margin and out-of-scope check), the
+slide deck and video script, and a draft of this README.
+
+My own work: I chose the project question and the DESI topic-finding focus; I collected the
+abstracts and ran BERTopic on them in HW7; I built the mid-term galaxy visualizations and the
+sample dataset; I ran the training script and retrained it after the first results showed the
+classifier doing worse than the nearest-centroid baseline (72.9% vs 84.5%) [confirm: and
+tuned the regularization to fix it.
+
+How I checked the AI's work: I ran the server and client locally from a fresh clone,
+following this README and tried an in-scope abstract, an ambiguous text and an off-topic
+sentence. Testing found problems that I reported and had fixed: blank image slots in the Images
+tab, a crash risk in the Network tab, and the original model scoring below its baseline. I
+compared every metric in the README and slides with `training/metrics.json`, and the failure
+examples with `training/failures.json`. I did not use AI-generated numbers that I could not
+trace to those files. The AI wrote code and text, but the data, the decisions, the final
+testing and the claims in this README are mine.
