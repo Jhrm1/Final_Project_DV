@@ -1,6 +1,8 @@
 .venv/
 venv/
 __pycache__/
-*.fits
+*.pyc
 .ipynb_checkpoints/
 .DS_Store
+.streamlit/secrets.toml
+*.mp4
