@@ -1,0 +1,14 @@
+{
+  "n_docs": 851,
+  "n_unassigned_excluded": 80,
+  "n_topics": 18,
+  "temperature_fitted": 0.8,
+  "ood_threshold": 0.6999652981758118,
+  "test_accuracy_logreg": 0.9161290322580645,
+  "test_macro_f1_logreg": 0.8812026390457763,
+  "test_accuracy_centroid_baseline": 0.8451612903225807,
+  "test_accuracy_majority_baseline": 0.38064516129032255,
+  "ece_before_scaling": 0.08347690566893547,
+  "ece_after_scaling": 0.048765847375316,
+  "offtopic_flagged_fraction": 1.0
+}
